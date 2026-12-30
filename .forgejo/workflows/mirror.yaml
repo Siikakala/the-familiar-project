@@ -14,18 +14,22 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Sanitize Public Tree
+      - name: Sanitize Public History
         run: |
-          git config user.name "Mira Ojamo"
-          git config user.email "1149108+Siikakala@users.noreply.github.com"
-
-          # Strip private video production files from the public GitHub mirror
-          if [ -d "video-production" ]; then
-            git rm -rf video-production/
+          if ! command -v git-filter-repo >/dev/null 2>&1; then
+            if command -v apt-get >/dev/null 2>&1; then
+              apt-get update -qq && apt-get install -y -qq git-filter-repo >/dev/null 2>&1 || true
+            fi
+          fi
+          if ! command -v git-filter-repo >/dev/null 2>&1; then
+            curl -fsSL https://raw.githubusercontent.com/newren/git-filter-repo/main/git-filter-repo -o /tmp/git-filter-repo
+            chmod +x /tmp/git-filter-repo
+            FILTER_REPO="python3 /tmp/git-filter-repo"
+          else
+            FILTER_REPO="git-filter-repo"
           fi
 
-          # Commit sanitized state on detached HEAD
-          git commit -m "chore(public): sync sanitized tree to github [skip ci]" || true
+          $FILTER_REPO --path video-production/ --path scripts/ --invert-paths --force
 
       - name: Push to GitHub Mirror
         env:
