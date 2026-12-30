@@ -69,7 +69,7 @@
 
 | Date | Deliverable / Milestone | Model(s) | Tasks / Runs | Est. Cost ($ / €) | Status / Notes |
 |:---|:---|:---|:---:|:---:|:---|
-| Dec 2026 | Episode 1 YouTube Intro Script ("The Invocation") | GPT Sol Pro (`openai/gpt-6.2-sol-pro`) | 2 tasks (`t_167d9f19`, `t_866e41f9`) | $0.96 (~€0.92) | Complete (Draft + Revision 2 locked in `scripts/episode-01-intro.md`) |
+| Dec 2026 | Episode 1 YouTube Intro Script ("The Invocation") | GPT Sol Pro (`openai/gpt-6.2-sol-pro`) | 2 tasks (`t_167d9f19`, `t_866e41f9`) | $0.96 (~€0.92) | Complete (Draft + Revision 2 locked in `video-production/episode-01-intro.md`) |
 
 ---
 

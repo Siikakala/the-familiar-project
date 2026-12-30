@@ -19,9 +19,9 @@ jobs:
           git config user.name "Mira Ojamo"
           git config user.email "1149108+Siikakala@users.noreply.github.com"
 
-          # Strip private production scripts from the public GitHub mirror
-          if [ -d "scripts" ]; then
-            git rm -rf scripts/
+          # Strip private video production files from the public GitHub mirror
+          if [ -d "video-production" ]; then
+            git rm -rf video-production/
           fi
 
           # Commit sanitized state on detached HEAD
