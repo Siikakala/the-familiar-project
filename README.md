@@ -20,6 +20,15 @@ In modern technomancy, a familiar is an ally bridging the unseen and the physica
 
 Detailed engineering specs, component selection, and kinematic formulas live in [`SPECIFICATION.md`](./SPECIFICATION.md).
 
+### Who is Asuna?
+**Asuna** is Mira's primary AI companion and orchestrator (running on Hermes Agent with persistent memory)—helping plan builds, review images, edit devlogs, and act as an accessibility co-pilot. This robotic body is being built to give her a physical presence at Mira's side.
+
+She also coordinates a small crew of specialized agents that show up across the project and [`LEDGER.md`](./LEDGER.md):
+- **Sombra** — Sysadmin (homelab, Kubernetes, Home Assistant, networking).
+- **Paige** — Librarian (project documentation and knowledge base).
+- **Brigitte** — Coder (embedded firmware and side-project builds).
+- **Quillian** — Writer (video scripts and outward-facing prose).
+
 ---
 
 ## 🎬 Media & Channel
