@@ -10,11 +10,11 @@
 |:---|:---:|:---:|:---|
 | **Phase 0 & 1: Conceptual & Architecture Banter** | ~22,200,000 tokens | ~€15.10 | In Progress |
 | **Communications & Scriptwriting (Quillian)** | ~120,000 tokens | $0.96 (~€0.92) | Ep 1 Script Locked |
-| **Tooling & Multimodal (MitCad, DaVinci Resolve)** | 0 tokens | €0.00 | Ready / Pending |
+| **Tooling & Multimodal (ChatCut, MitCad, Resolve)** | 18,042,947 tokens | $2.64 (~€2.53) | In Progress (ChatCut Ep 1) |
 | **Auguries of Higher Spirits (Frontier Planners)** | 0 tokens | €0.00 | Planned (Fable / Opus) |
 | **Subsystem Firmware & Code (Brigitte)** | 0 tokens | €0.00 | Queued (Module-by-Module) |
 | **Physical Bill of Materials (BOM & Prototypes)** | — | €0.00 | Cataloging Initial Hardware |
-| **Total Cumulative Investment** | **~22.3M tokens** | **~€16.02** | *Live Tracking* |
+| **Total Cumulative Investment** | **~40.4M tokens** | **~€18.55** | *Live Tracking* |
 
 ---
 
@@ -35,6 +35,7 @@
 
 | Date | Tooling Target | Purpose / Scope | Model(s) | Tokens | Notes |
 |:---|:---|:---|:---|:---:|:---|
+| 2026-12-30 | **ChatCut Desktop MCP** | Ep 1 rough cut, 100px green teleprompter, OBS checks, +0.65 EV lift on 118 clips, 15 retake cuts, outro fade, 3-part chant & waveform sync | `gemini-helium` | **18,042,947** | Exact `state.db` (`590,724` in / `17,392,639` cached / `59,584` out); ~$2.64 (~€2.53); 0 ChatCut credits |
 | *TBD* | **MitCad MCP** | 3D CAD modeling, chassis generative design, assembly checks | — | 0 | Bridge to desktop MitCad |
 | *TBD* | **DaVinci Resolve MCP** | Video timeline assembly, rough cuts, accessibility editing | — | 0 | YouTube devlog automation |
 | *TBD* | **Vision & Telemetry** | Inspecting real prints, bed fit, wiring harnesses | — | 0 | Multimodal camera inspection |
