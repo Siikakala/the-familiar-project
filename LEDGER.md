@@ -1,6 +1,8 @@
 # The Familiar Project — Compute & Hardware Ledger
 
 > **Purpose:** Transparent, meticulous accounting of all research, compute (LLM tokens), tooling, software development, and physical prototyping expenses required to bring the familiar to life.
+>
+> **Billing Note:** Google Gemini usage is billed **token-by-token** (pay-as-you-go) due to high usage and Nous Research's cut. Non-Google models—including Quillian, Paige, and any auguries to Astra—are routed through **Nous Research**, so their tokens are covered by the flat $20 monthly subscription fee rather than charged per call. Estimated costs listed for Nous-routed rows reflect API-equivalent value for comparison. Once the coding phase starts, a separate Claude subscription may be added depending on pricing; for now, those runs fall under Nous as well.
 
 ---
 
